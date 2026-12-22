@@ -1,0 +1,37 @@
+seed | m | LLL | BKZ-20 | BKZ-30
+340064 | 43 | False | True | True | 1.3s
+340064 | 45 | False | True | True | 1.5s
+340064 | 48 | False | True | True | 1.9s
+340064 | 49 | False | True | True | 2.6s
+340064 | 50 | False | True | True | 2.5s
+340064 | 52 | False | True | True | 2.6s
+340064 | 55 | True | True | True | 3.5s
+123456 | 43 | False | False | False | 1.5s
+123456 | 45 | False | False | True | 1.6s
+123456 | 48 | False | True | True | 2.3s
+123456 | 49 | False | True | True | 2.5s
+123456 | 50 | True | True | True | 2.3s
+123456 | 52 | True | True | True | 3.0s
+123456 | 55 | True | True | True | 3.1s
+1 | 43 | False | False | False | 1.2s
+1 | 45 | False | False | True | 1.3s
+1 | 48 | False | True | True | 1.7s
+1 | 49 | False | True | True | 1.8s
+1 | 50 | False | True | True | 1.9s
+1 | 52 | False | True | True | 2.5s
+1 | 55 | True | True | True | 3.0s
+2 | 43 | False | False | False | 1.5s
+2 | 45 | False | False | True | 1.5s
+2 | 48 | False | True | True | 2.4s
+2 | 49 | False | True | True | 1.9s
+2 | 50 | False | True | True | 2.9s
+2 | 52 | False | True | True | 3.5s
+2 | 55 | False | True | True | 4.0s
+3 | 43 | False | False | False | 1.4s
+3 | 45 | False | True | True | 1.5s
+3 | 48 | False | True | True | 2.1s
+3 | 49 | False | True | True | 3.0s
+3 | 50 | False | True | True | 2.4s
+3 | 52 | True | True | True | 3.0s
+3 | 55 | False | True | True | 3.8s
+FINI
